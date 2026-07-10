@@ -1,0 +1,21 @@
+==================== 2026-07-10T06:32:09.570779Z | 019f4ab9-f835-70d2-9ded-e7ecfa65043a ====================
+06:32:09.578740 [info ]: Installing dbt project and profile setup
+06:32:09.666718 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+06:32:09.673754 [info ]: Success Project created successfully!
+06:32:09.674605 [info ]: Info Project name: jaffle_shop
+06:32:09.675444 [info ]: Info Project directory: jaffle_shop
+06:32:09.676965 [info ]: Info Setting up your profile...
+06:32:09.687725 [info ]: Loading ~/.dbt/profiles.yml
+06:32:09.740263 [info ]: Info Creating new profile...
+06:32:22.978064 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+==================== 2026-07-10T06:33:58.082910Z | 019f4abb-a040-78d2-bfde-c42ec7b80aba ====================
+06:33:58.092154 [info ]: Installing dbt project and profile setup
+06:33:58.098275 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+06:33:58.135243 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+06:33:58.136467 [info ]: Success Project created successfully!
+06:33:58.137262 [info ]: Info Project name: jaffle_shop_1
+06:33:58.137601 [info ]: Info Project directory: jaffle_shop_1
+06:33:58.137927 [info ]: Info Setting up your profile...
+06:33:58.139305 [info ]: Loading ~/.dbt/profiles.yml
+06:33:58.140658 [info ]: Info Creating new profile...
+06:34:00.085334 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
